@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Stock dashboard preview</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="dash">
+<p class="demo-strip">Dashboard preview. Changes stay in this browser only. The real dashboard has a login and a database.</p>
+<main class="inner wrap">
+  <div class="dash-head">
+    <div><h1>Medicine stock</h1><p id="store"></p></div>
+    <div class="actions"><label class="btn" for="file">Import CSV</label><input id="file" type="file" accept=".csv" class="skip"><button type="button" class="btn" id="export">Export CSV</button></div>
+  </div>
+  <p class="stale" id="stale" hidden></p>
+  <div class="dash-bar">
+    <p id="state" role="status"></p>
+    <a href="stock.html">View public page</a>
+    <button type="button" class="btn btn-main" id="publish">Publish stock</button>
+  </div>
+  <p class="msg" id="error" role="alert"></p>
+  <form class="add" id="add"><h2>Add an item</h2><div id="fields" style="display:contents"></div><button class="btn btn-main">Add item</button></form>
+  <div class="search"><label for="find">Find an item</label><input id="find" type="search" autocomplete="off"></div>
+  <p class="none" id="none" hidden></p>
+  <table class="stock"><thead><tr id="head"></tr></thead><tbody id="rows"></tbody></table>
+</main>
+<script src="stock-data.js"></script>
+<script src="dashboard.js"></script>
+</body>
+</html>

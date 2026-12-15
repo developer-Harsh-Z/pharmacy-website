@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="hi" data-lang="hi" data-demo>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Medicine stock at Namoona Hospital Pharmacy, Lucknow</title>
+<meta name="description" content="Weekly medicine stock list at Namoona Hospital Pharmacy, Lucknow, with purchase and patient prices.">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://developer-harsh-z.github.io/pharmacy-website/demo/hospital-pharmacy/stock.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Medicine stock at Namoona Hospital Pharmacy, Lucknow">
+<meta property="og:description" content="Weekly medicine stock list at Namoona Hospital Pharmacy, Lucknow, with purchase and patient prices.">
+<meta property="og:url" content="https://developer-harsh-z.github.io/pharmacy-website/demo/hospital-pharmacy/stock.html">
+<meta name="theme-color" content="#06563f">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/hind-600-devanagari.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<script>try{var l=localStorage.getItem("lang");if(l==="en"||l==="hi"){document.documentElement.dataset.lang=l;document.documentElement.lang=l}}catch(e){}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Pharmacy", "name": "Namoona Hospital Pharmacy", "alternateName": "नमूना हॉस्पिटल फार्मेसी", "url": "https://developer-harsh-z.github.io/pharmacy-website/demo/hospital-pharmacy", "telephone": "+91 00000 00000", "address": {"@type": "PostalAddress", "streetAddress": "Ground floor, Namoona Hospital, Demo Nagar, Lucknow, Uttar Pradesh", "addressLocality": "Lucknow", "addressRegion": "Uttar Pradesh", "postalCode": "226000", "addressCountry": "IN"}, "geo": {"@type": "GeoCoordinates", "latitude": 26.8467, "longitude": 80.9462}, "openingHoursSpecification": {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], "opens": "00:00", "closes": "23:59"}}</script>
+</head>
+<body>
+<a class="skip" href="#main"><span lang="hi">सीधे जानकारी पर जाएँ</span><span lang="en">Skip to content</span></a>
+<p class="demo-strip"><span lang="hi">डेमो वेबसाइट। दुकान, लाइसेंस, लोग और स्टॉक काल्पनिक हैं।</span><span lang="en">Demo website. The store, licences, people and stock are fictional.</span> <a href="dashboard.html"><span lang="hi">डैशबोर्ड देखें</span><span lang="en">See the dashboard</span></a></p>
+<header class="top">
+  <nav aria-label="Main"><a href="index.html"><span lang="hi">होम</span><span lang="en">Home</span></a><a href="stock.html" aria-current=page><span lang="hi">दवा सूची</span><span lang="en">Medicine stock</span></a><a href="licence.html"><span lang="hi">लाइसेंस और फार्मासिस्ट</span><span lang="en">Licence and pharmacist</span></a><a href="about.html"><span lang="hi">दुकान के बारे में</span><span lang="en">About</span></a><a href="contact.html"><span lang="hi">पता और संपर्क</span><span lang="en">Contact</span></a></nav>
+  <div class="lang" role="group" aria-label="भाषा / Language">
+    <button type="button" data-set-lang="hi" lang="hi-IN">हिन्दी</button><button type="button" data-set-lang="en" lang="en-IN">English</button>
+  </div>
+</header>
+<main id="main" class="inner">
+<div class="wrap">
+<h1><span lang="hi">दवा सूची</span><span lang="en">Medicine stock</span></h1>
+<p class="lede"><span data-updated><span lang="hi">स्टॉक अपडेट: 14 दिसंबर 2026</span><span lang="en">Stock updated: 14 December 2026</span></span></p>
+<p lang="hi">PTR वह कीमत है जिस पर फार्मेसी ने दवा खरीदी। PTC वह कीमत है जो मरीज़ देता है। दोनों एक पैक की कीमत हैं।</p><p lang="en">PTR is the price the pharmacy paid. PTC is the price the patient pays. Both are for one pack.</p>
+<form class="search" role="search" data-filter>
+  <label for="q"><span lang="hi">दवा का नाम लिखें</span><span lang="en">Type a medicine name</span></label>
+  <div><input id="q" name="q" type="search" autocomplete="off" placeholder="Paracetamol"></div>
+</form>
+<p class="count" role="status" data-count></p>
+<table class="stock" data-kind="hospital">
+<thead><tr><th scope="col"><span lang="hi">ब्रांड</span><span lang="en">Brand</span></th><th scope="col"><span lang="hi">जेनेरिक नाम</span><span lang="en">Generic name</span></th><th scope="col"><span lang="hi">निर्माता</span><span lang="en">Manufacturer</span></th><th scope="col"><span lang="hi">पैक</span><span lang="en">Pack</span></th><th scope="col"><span lang="hi">स्टॉक</span><span lang="en">Stock</span></th><th scope="col" class=num><span lang="hi">खरीद कीमत (PTR)</span><span lang="en">Purchase price (PTR)</span></th><th scope="col" class=num><span lang="hi">मरीज़ की कीमत (PTC)</span><span lang="en">Patient price (PTC)</span></th></tr></thead>
+<tbody>
+<tr><th scope="row" data-hi="ब्रांड" data-en="Brand">Democef 1 g</th><td data-hi="जेनेरिक नाम" data-en="Generic name">Ceftriaxone 1 g injection</td><td data-hi="निर्माता" data-en="Manufacturer">Example Pharma (fictional)</td><td data-hi="पैक" data-en="Pack">1 vial</td><td data-hi="स्टॉक" data-en="Stock"><span class="st st-in"><b>64</b> <span lang="hi">उपलब्ध</span><span lang="en">In stock</span></span></td><td class="num" data-hi="खरीद कीमत (PTR)" data-en="Purchase price (PTR)">₹31.50</td><td class="num" data-hi="मरीज़ की कीमत (PTC)" data-en="Patient price (PTC)">₹42.00</td></tr>
+<tr><th scope="row" data-hi="ब्रांड" data-en="Brand">Demopan IV</th><td data-hi="जेनेरिक नाम" data-en="Generic name">Pantoprazole 40 mg injection</td><td data-hi="निर्माता" data-en="Manufacturer">Example Pharma (fictional)</td><td data-hi="पैक" data-en="Pack">1 vial</td><td data-hi="स्टॉक" data-en="Stock"><span class="st st-in"><b>88</b> <span lang="hi">उपलब्ध</span><span lang="en">In stock</span></span></td><td class="num" data-hi="खरीद कीमत (PTR)" data-en="Purchase price (PTR)">₹22.00</td><td class="num" data-hi="मरीज़ की कीमत (PTC)" data-en="Patient price (PTC)">₹30.00</td></tr>
+<tr><th scope="row" data-hi="ब्रांड" data-en="Brand">Demopara IV</th><td data-hi="जेनेरिक नाम" data-en="Generic name">Paracetamol 1 g/100 ml infusion</td><td data-hi="निर्माता" data-en="Manufacturer">Sample Labs (fictional)</td><td data-hi="पैक" data-en="Pack">100 ml bottle</td><td data-hi="स्टॉक" data-en="Stock"><span class="st st-in"><b>40</b> <span lang="hi">उपलब्ध</span><span lang="en">In stock</span></span></td><td class="num" data-hi="खरीद कीमत (PTR)" data-en="Purchase price (PTR)">₹68.00</td><td class="num" data-hi="मरीज़ की कीमत (PTC)" data-en="Patient price (PTC)">₹85.00</td></tr>
+<tr><th scope="row" data-hi="ब्रांड" data-en="Brand">Demosal NS</th><td data-hi="जेनेरिक नाम" data-en="Generic name">Sodium chloride 0.9% infusion</td><td data-hi="निर्माता" data-en="Manufacturer">Sample Labs (fictional)</td><td data-hi="पैक" data-en="Pack">500 ml bottle</td><td data-hi="स्टॉक" data-en="Stock"><span class="st st-in"><b>210</b> <span lang="hi">उपलब्ध</span><span lang="en">In stock</span></span></td><td class="num" data-hi="खरीद कीमत (PTR)" data-en="Purchase price (PTR)">₹24.00</td><td class="num" data-hi="मरीज़ की कीमत (PTC)" data-en="Patient price (PTC)">₹32.00</td></tr>
+<tr><th scope="row" data-hi="ब्रांड" data-en="Brand">Demosetron</th><td data-hi="जेनेरिक नाम" data-en="Generic name">Ondansetron 4 mg/2 ml injection</td><td data-hi="निर्माता" data-en="Manufacturer">Example Pharma (fictional)</td><td data-hi="पैक" data-en="Pack">1 ampoule</td><td data-hi="स्टॉक" data-en="Stock"><span class="st st-low"><b>7</b> <span lang="hi">कम बची है</span><span lang="en">Low stock</span></span></td><td class="num" data-hi="खरीद कीमत (PTR)" data-en="Purchase price (PTR)">₹6.20</td><td class="num" data-hi="मरीज़ की कीमत (PTC)" data-en="Patient price (PTC)">₹9.00</td></tr>
+<tr><th scope="row" data-hi="ब्रांड" data-en="Brand">Demomero 1 g</th><td data-hi="जेनेरिक नाम" data-en="Generic name">Meropenem 1 g injection</td><td data-hi="निर्माता" data-en="Manufacturer">Sample Labs (fictional)</td><td data-hi="पैक" data-en="Pack">1 vial</td><td data-hi="स्टॉक" data-en="Stock"><span class="st st-out"><b>0</b> <span lang="hi">अभी नहीं है</span><span lang="en">Out of stock</span></span></td><td class="num" data-hi="खरीद कीमत (PTR)" data-en="Purchase price (PTR)">₹310.00</td><td class="num" data-hi="मरीज़ की कीमत (PTC)" data-en="Patient price (PTC)">₹395.00</td></tr>
+<tr><th scope="row" data-hi="ब्रांड" data-en="Brand">Democath 20G</th><td data-hi="जेनेरिक नाम" data-en="Generic name">IV cannula 20G</td><td data-hi="निर्माता" data-en="Manufacturer">Trial Devices (fictional)</td><td data-hi="पैक" data-en="Pack">1 piece</td><td data-hi="स्टॉक" data-en="Stock"><span class="st st-in"><b>150</b> <span lang="hi">उपलब्ध</span><span lang="en">In stock</span></span></td><td class="num" data-hi="खरीद कीमत (PTR)" data-en="Purchase price (PTR)">₹18.00</td><td class="num" data-hi="मरीज़ की कीमत (PTC)" data-en="Patient price (PTC)">₹26.00</td></tr>
+<tr><th scope="row" data-hi="ब्रांड" data-en="Brand">Demoset</th><td data-hi="जेनेरिक नाम" data-en="Generic name">IV infusion set</td><td data-hi="निर्माता" data-en="Manufacturer">Trial Devices (fictional)</td><td data-hi="पैक" data-en="Pack">1 piece</td><td data-hi="स्टॉक" data-en="Stock"><span class="st st-in"><b>132</b> <span lang="hi">उपलब्ध</span><span lang="en">In stock</span></span></td><td class="num" data-hi="खरीद कीमत (PTR)" data-en="Purchase price (PTR)">₹14.50</td><td class="num" data-hi="मरीज़ की कीमत (PTC)" data-en="Patient price (PTC)">₹21.00</td></tr>
+</tbody>
+</table>
+<p class="none" data-none hidden><span lang="hi">यह नाम सूची में नहीं है। दुकान पर फ़ोन करके पूछ लें, हो सकता है कोई दूसरा ब्रांड मिल जाए।</span><span lang="en">That name is not on the list. Call the store to ask; the same medicine may be here under another brand.</span></p>
+<p class="fine"><span lang="hi">दिन भर में स्टॉक बदलता रहता है। दूर से आ रहे हों तो पहले फ़ोन कर लें।</span><span lang="en">Stock changes during the day. Call before travelling far.</span></p>
+<div class="actions"><a class="btn btn-main" data-contact href="tel:+910000000000"><span lang="hi">फ़ोन करें</span><span lang="en">Call the store</span></a><a class="btn" data-contact href="https://wa.me/910000000000"><span lang="hi">WhatsApp करें</span><span lang="en">WhatsApp the store</span></a><a class="btn" href="https://www.google.com/maps/search/?api=1&query=26.8467,80.9462" rel="noopener" target="_blank"><span lang="hi">रास्ता देखें</span><span lang="en">Get directions</span></a></div>
+</div>
+</main>
+<footer class="foot">
+  <p class="foot-name"><span lang="hi">नमूना हॉस्पिटल फार्मेसी</span><span lang="en">Namoona Hospital Pharmacy</span></p>
+  <p><span lang="hi">भूतल, नमूना हॉस्पिटल, डेमो नगर, लखनऊ, उत्तर प्रदेश</span><span lang="en">Ground floor, Namoona Hospital, Demo Nagar, Lucknow, Uttar Pradesh</span></p>
+  <p><span lang="hi">ड्रग लाइसेंस</span><span lang="en">Drug licence</span>: DEMO-20-000000, DEMO-21-000000</p>
+  <p><span lang="hi">इस वेबसाइट पर दवा की ऑनलाइन बिक्री नहीं होती। पर्चे वाली दवाएँ दुकान पर डॉक्टर का पर्चा दिखाने पर ही मिलेंगी।</span><span lang="en">This website does not sell medicines online. Prescription medicines are supplied at the store against a valid prescription.</span></p>
+</footer>
+<script src="stock-data.js"></script>
+<script src="site.js"></script>
+</body>
+</html>
