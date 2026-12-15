@@ -50,6 +50,14 @@
     const fmt = (l) => d.toLocaleDateString(l, { day: "numeric", month: "long", year: "numeric" });
     document.querySelectorAll("[data-updated]").forEach((e) =>
       e.replaceChildren(...both("स्टॉक अपडेट: " + fmt("hi-IN"), "Stock updated: " + fmt("en-GB"))));
+    document.querySelectorAll("[data-item]").forEach((li) => {
+      const item = saved.items.find((i) => i.generic === li.dataset.item);
+      if (!item) return li.remove();
+      const [k, h, e] = item.qty <= 0 ? ["out", "अभी नहीं है", "Out of stock"] : item.qty <= store.low ? ["low", "कम बची है", "Low stock"] : ["in", "उपलब्ध", "In stock"];
+      const st = li.querySelector("[data-st]");
+      st.className = "st st-" + k;
+      st.replaceChildren(...both(h, e));
+    });
     const body = document.querySelector(".stock tbody");
     body?.replaceChildren(...saved.items.map((item) => {
       const tr = document.createElement("tr");
